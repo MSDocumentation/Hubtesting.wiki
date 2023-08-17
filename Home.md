@@ -1,1 +1,2 @@
-# Welcome to the Hubtesting wiki!
+# Welcome to the Hubtesting wiki!  
+Ready or not
